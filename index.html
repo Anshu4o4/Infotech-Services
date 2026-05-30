@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infotech Wizard - Hero</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@500&family=Inter:wght@600&family=Roboto:wght@400;500;600;700;800&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="nav">
+        <div class="nav-inner">
+          <div class="logo">
+            <img
+              class="logo-image"
+              src="Assets - Images & Icons/Logo.png"
+              alt="Infotech Wizard"
+            />
+          </div>
+          <nav class="nav-links">
+            <a class="nav-link is-active" href="#">
+              <span class="nav-icon">
+                <img src="Assets - Images & Icons/Home.png" alt="" />
+              </span>
+              Home
+            </a>
+            <a class="nav-link" href="#">
+              <span class="nav-icon">
+                <img src="Assets - Images & Icons/AboutUs.png" alt="" />
+              </span>
+              About Us
+            </a>
+            <a class="nav-link" href="#">
+              <span class="nav-icon">
+                <img src="Assets - Images & Icons/Our Services.png" alt="" />
+              </span>
+              Our Services
+            </a>
+            <a class="nav-link" href="#">
+              <span class="nav-icon">
+                <img src="Assets - Images & Icons/Pricing.png" alt="" />
+              </span>
+              Pricing
+            </a>
+            <a class="nav-link" href="#">
+              <span class="nav-icon">
+                <img src="Assets - Images & Icons/FAQ.png" alt="" />
+              </span>
+              FAQ
+            </a>
+            <a class="nav-link" href="#">
+              <span class="nav-icon">
+                <img src="Assets - Images & Icons/Contact.png" alt="" />
+              </span>
+              Contact
+            </a>
+          </nav>
+          <div class="nav-actions">
+            <button class="btn btn-primary btn-small">
+              <span class="btn-icon">
+                <img src="Assets - Images & Icons/Contact-icon.png" alt="" />
+              </span>
+              Contact us
+            </button>
+            <button class="nav-toggle" type="button" aria-label="Open menu">
+              <img src="Assets - Images & Icons/Menu.png" alt="" />
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-ellipse" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <div class="hero-content">
+            <h1>
+              Simplifying <span class="heading-underline">Compliance</span> for Research Analysts
+            </h1>
+            <p class="hero-lead">
+              Stay focused on your insights—we’ll handle the compliance. Our expert solutions ensure
+              your research practices meet every regulatory requirement with confidence and ease
+            </p>
+            <ul class="hero-list">
+              <li>
+                <img class="check-icon" src="Assets - Images & Icons/check-sign.png" alt="" />
+                <span>End-to-end compliance support</span>
+              </li>
+              <li>
+                <img class="check-icon" src="Assets - Images & Icons/check-sign.png" alt="" />
+                <span>Regulatory filings made simple</span>
+              </li>
+              <li>
+                <img class="check-icon" src="Assets - Images & Icons/check-sign.png" alt="" />
+                <span>Tailored solutions for independent analysts &amp; firms</span>
+              </li>
+            </ul>
+            <div class="hero-actions">
+              <button class="btn btn-primary">Contact us</button>
+              <button class="btn btn-outline">Our Services</button>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img
+              class="hero-image"
+              src="Assets - Images & Icons/Banner Image.png"
+              alt="Compliance illustration"
+            />
+            <img
+              class="hero-vector hero-vector--one"
+              src="Assets - Images & Icons/Vector1.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <img
+              class="hero-vector hero-vector--two"
+              src="Assets - Images & Icons/Vector2.png"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="compliance">
+        <div class="compliance-inner">
+          <div class="compliance-header">
+            <h2>Why Compliance Matters for Research Analysts</h2>
+            <p>
+              In today’s regulatory environment, even a small oversight can lead to penalties,
+              reputational risks, and loss of client trust. We help Research Analysts and firms
+              navigate complex compliance requirements so they can focus on delivering high-quality
+              research without worry.
+            </p>
+          </div>
+
+          <div class="compliance-body">
+            <div class="compliance-graphic">
+              <img
+                class="compliance-image"
+                src="Assets - Images & Icons/Section2-Image.png"
+                alt="Compliance illustration"
+              />
+            </div>
+
+            <div class="compliance-cards">
+              <article class="info-card">
+                <img src="Assets - Images & Icons/Regulatory Clarity.png" alt="" />
+                <div>
+                  <h3>Regulatory Clarity</h3>
+                  <p>We decode complex compliance rules into simple, actionable steps.</p>
+                </div>
+              </article>
+
+              <article class="info-card">
+                <img src="Assets - Images & Icons/Hassle-Free Filings Clarity.png" alt="" />
+                <div>
+                  <h3>Hassle-Free Filings</h3>
+                  <p>From registration to ongoing reporting—we manage it end-to-end.</p>
+                </div>
+              </article>
+
+              <article class="info-card">
+                <img src="Assets - Images & Icons/Risk Protection.png" alt="" />
+                <div>
+                  <h3>Risk Protection</h3>
+                  <p>Stay ahead of audits, inspections, and compliance gaps with proactive support.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const toggleBtn = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (toggleBtn && navLinks) {
+          toggleBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('is-open');
+          });
+
+          // Close menu when clicking outside
+          document.addEventListener('click', (e) => {
+            if (!navLinks.contains(e.target) && !toggleBtn.contains(e.target)) {
+              navLinks.classList.remove('is-open');
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
